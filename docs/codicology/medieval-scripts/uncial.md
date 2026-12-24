@@ -155,6 +155,18 @@ the **Codex Amiatinus**, now in Florence
 by well-trained English scribes, who learned from Italian models
 ([Wright, “English Uncial” 442, 450–51][wright-english]).
 
+Look at the two forms of **F** in plate III of David H. Wright's study of the
+Codex Amiatinus. The third scribe is copying the preface to 1 Kings and trying
+out a simpler uncial for the chapter lists. On line 15 he writes the **F** of
+the chapter lists. Two lines later he uses the **F** of the main text. This
+switch is what Wright means when he writes that “our scribe hesitates, mixes
+his forms” ([“English Uncial” 454][wright-english]).
+
+By the foot of the page, the scribe has returned to the letter shapes of the
+main text and to its *ductus*, the way he forms the strokes. The change is
+temporary. By the end of the preface, the simpler forms have taken over
+([Wright, “English Uncial” 454, pls. II–III][wright-english]).
+
 ## From Book Hand to Display Letter
 
 In Carolingian Europe, books written entirely in uncial were mostly Gospels and
