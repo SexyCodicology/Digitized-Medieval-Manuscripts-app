@@ -121,7 +121,7 @@ the difficulty of reading it.
 Other manuscripts arrange several scripts within one book. In the
 *Benedictional of St Æthelwold*, London, British Library, Add MS 49598, Godeman
 wrote the main text in large Caroline minuscule. The opening lines of blessings
-use Rustic Capitals, Square Capitals, or uncial according to the occasion.
+use Rustic Capitals, Square Capitals, or [uncial](uncial.md) according to the occasion.
 These changes help distinguish parts of a book made for a bishop whose tenure
 at Winchester ran from 963 to 984 ([“Add MS 49598”][benedictional]).
 
