@@ -48,7 +48,9 @@ the following hierarchy:
 
 ## Square Capitals
 
-## Uncial
+## [Uncial](uncial.md)
+
+Read a seventh-century fragment of Gregory of Tours and learn to recognise uncial A, D, E and M.
 
 ## Visigothic Minuscule
 
