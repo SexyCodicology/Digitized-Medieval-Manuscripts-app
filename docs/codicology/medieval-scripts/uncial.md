@@ -1,10 +1,10 @@
 ---
-title: Uncial Script in Latin Manuscripts
+title: Uncial script in Latin manuscripts
 description: >-
   Learn to recognise Latin uncial by its A, D, E and M. Read a seventh-century fragment of Gregory of Tours and explore the script of the Codex Amiatinus.
 ---
 
-# Uncial Script: How to Read Latin Uncial
+# Uncial script: How to read Latin uncial
 
 Open Leiden University Libraries, BPL 21, and you meet a small puzzle. Most of
 the volume is a late ninth-century copy, in [Caroline minuscule](caroline-minuscule.md), of a Latin adaptation
@@ -21,7 +21,7 @@ Image: [Leiden University Libraries][bpl21];
 [CC BY 4.0][cc-by]. Cropped from the digitised opening and
 converted to WebP.*
 
-## What Makes a Letter Uncial?
+## What makes a letter uncial?
 
 Uncial is a **majuscule**: broadly speaking, its letters live between two
 imaginary lines, as capitals do. Its look is rounded, with a clear contrast
@@ -48,7 +48,7 @@ as d, h, l, p and q, poke out, and usually not far. Later hands can have much
 longer ascenders (strokes rising upwards) and descenders (strokes dropping
 below) ([Babcock, “Uncial Script”][babcock-uncial]).
 
-## Reading a Real Leaf
+## Reading a real leaf
 
 The first line says *sacra porcis squalentib(us)*. The small circle after **B** supplies *-us*, expanded here in parentheses. The column begins in the
 middle of a sentence, so our first encounter is with “holy things” and “filthy
@@ -70,14 +70,14 @@ without distinguishing “persons”, because it was unworthy to call God a pers
 like a human being made of flesh.
 
 
-## What Did Jerome Mean?
+## What did Jerome mean?
 
 The name sounds official, but it has an untidy history. In the preface to his
 translation of the Book of Job, Jerome wrote scornfully of luxury books on
 purple parchment, lettered in gold and silver or in what people commonly called
 “uncial letters”. Such things, he said, were burdens rather than books. He would
 take modest, carefully corrected copies instead
-([Mayvaert 185, 187][meyvaert]).
+([Meyvaert 185, 187][meyvaert]).
 
 Did “uncial letters” name the script we have just been reading? That is far from
 certain. The Latin adjective refers to an ounce or an inch, and Babcock thinks
@@ -86,16 +86,16 @@ precious metal, or both. It may not even refer to a particular script
 ([Babcock, “Uncial Script”][babcock-uncial]). Bernhard Bischoff understood
 Jerome to mean the “inch-high” letters of luxurious Christian manuscripts, and
 argued that the scholar Jean Mabillon mistakenly transferred the expression to
-a kind of Roman script ([Bischoff 70][bischoff]). Paul Mayvaert read it as
+a kind of Roman script ([Bischoff 70][bischoff]). Paul Meyvaert read it as
 popular, mocking talk about weight: the gold and silver were laid on thickly. Romans, he points out, also had an “uncial” variety of table grape,
-named for its size and weight ([Mayvaert 188][meyvaert]).
+named for its size and weight ([Meyvaert 188][meyvaert]).
 
 So the modern label is useful, provided we do not imagine a Roman scribe
 necessarily using it as we do. Babcock's sensible conclusion is that the name
 has stuck, and palaeographers now use it consistently enough to keep it
 ([“Uncial Script”][babcock-uncial]).
 
-## Where Did Uncial Come From?
+## Where did uncial come from?
 
 Here, too, the honest answer has some gaps. Very few Latin manuscripts in book
 scripts survive from before the fourth century. Babcock describes uncial as a
@@ -125,7 +125,7 @@ with strokes that regularly rise and fall beyond the body of the letters. About
 four times as many uncial examples survive, although the survival of luxury
 books may distort that comparison ([Babcock, “Half-Uncial”][babcock-half]).
 
-## How Did Uncial Change?
+## How did uncial change?
 
 Uncial books did not all look alike. More than 400 uncial books or fragments
 survive from the fourth to the ninth century. Italy supplies evidence from the
@@ -144,7 +144,7 @@ hanging triangles ([70–71][bischoff]). Dated examples are extremely rare, so
 most specimens can be placed only approximately
 ([Babcock, “Uncial Script”][babcock-uncial]).
 
-## A Workshop in Northumbria
+## A workshop in Northumbria
 
 One of the most impressive uncial projects took place at the twin monasteries of
 Wearmouth and Jarrow. Under Abbot Ceolfrid, their scribes produced three
@@ -167,7 +167,7 @@ main text and to its *ductus*, the way he forms the strokes. The change is
 temporary. By the end of the preface, the simpler forms have taken over
 ([Wright, “English Uncial” 454, pls. II–III][wright-english]).
 
-## From Book Hand to Display Letter
+## From book hand to display letter
 
 In Carolingian Europe, books written entirely in uncial were mostly Gospels and
 some liturgical works ([Bischoff 71][bischoff]). The Godescalc Lectionary, made for Charlemagne
@@ -183,7 +183,7 @@ too simple: in places such as Rome and Lucca, uncial remained a text hand into
 the early ninth century ([Bischoff 71][bischoff]). Some of its forms later
 entered Romanesque and Gothic title lettering ([71–72][bischoff]).
 
-## Your Turn to Look
+## Your turn to look
 
 Return to Fig. 1. Find a bowed A, then a D, an E and an M. Look for the letters
 that escape above or below the line. Where would you divide the words? Which
@@ -196,7 +196,7 @@ probably been together since the ninth century
 ([*De bello Judaico*, BPL 21][bpl21]). Uncial may make us think of grand Gospel
 books, but sometimes we meet it in the leaves someone put to another use.
 
-## Works Cited
+## Works cited
 
 Babcock, Robert G. “Half-Uncial.” *The Oxford Handbook of Latin Palaeography*,
 edited by Frank T. Coulson and Robert G. Babcock, Oxford UP, 2020,
@@ -218,7 +218,7 @@ Palaeography*, edited by Frank T. Coulson and Robert G. Babcock, Oxford UP,
 2020, pp. 236–61.
 [https://doi.org/10.1093/oxfordhb/9780195336948.013.54][ganz].
 
-Mayvaert, Paul. “‘Uncial Letters’: Jerome's Meaning of the Term.” *The Journal
+Meyvaert, Paul. “‘Uncial Letters’: Jerome's Meaning of the Term.” *The Journal
 of Theological Studies*, vol. 34, no. 1, 1983, pp. 185–88.
 [https://doi.org/10.1093/jts/34.1.185][meyvaert].
 
